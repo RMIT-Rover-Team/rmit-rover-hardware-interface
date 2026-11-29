@@ -27,6 +27,8 @@ MyActuatorMotor::MyActuatorMotor(GenericCan* can, int targetID, int dir ) {
 
 
 void MyActuatorMotor::calibrate() {
+    printf("Preparing to Calibrate!\n");
+
     //Calibrate the motor//
     struct __attribute__((packed)) CAN_Message {
         uint8_t command;

@@ -18,7 +18,7 @@ Authors:
 
 #define RAT_ODRIVE 0
 #define EQUINOX_ODRIVE 1
-#define EQUNIOX_TWO_MYACTUATOR 2
+#define EQUINOX_TWO_MYACTUATOR 2
 #define SOLSTICE_MINIROVER 3
 
 #define ROVER_BUILD_TARGET EQUINOX_TWO_MYACTUATOR
@@ -47,7 +47,7 @@ Authors:
 
     const int MotorDirs[MotorCount] = {-1,1,1,-1};
 
-#elif ROVER_BUILD_TARGET == EQUNIOX_TWO_MYACTUATOR
+#elif ROVER_BUILD_TARGET == EQUINOX_TWO_MYACTUATOR
 
     #define USE_MyActuator
     #define MotorCount 4

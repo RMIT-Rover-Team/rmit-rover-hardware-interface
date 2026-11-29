@@ -2,7 +2,7 @@
 CXX = g++
 
 # Compiler flags
-CXXFLAGS = -Wall -Wextra -std=c++11 -I ../../include/
+CXXFLAGS = -Wall -Wextra -std=c++11 -I ../../include/ -g
 
 # Source files
 SRCS = ../../src/fake_wrapper.cpp ../../src/odrive_controllers.cpp ../../src/odrive_wrapper.cpp ../../src/linear_calc.cpp ../../src/torque_handler.cpp ../../src/pid_calc.cpp ../../src/MyActuator_wrapper.cpp ../../src/SocketCanWrapper.cpp testDrive.cpp

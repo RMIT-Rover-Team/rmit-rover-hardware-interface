@@ -29,15 +29,19 @@ TorqueHandler::TorqueHandler(const char* canInterface){
 
         //Handle the test case - if we are in test mode we create a virtual motor, otherwise we create an actual odrive
         #ifdef TorqueHandler_TestMode
+            printf("Using Fake Motor %i\n",i);
             this->myMotors[i] = new FakeWrapper(MotorIDs[i]);
         #else
             #ifdef USE_ODrive
+                printf("Using ODrive Motor %i\n",i);
                 this->myMotors[i] = new ODriveWrapper(this->myController, MotorIDs[i], MotorDirs[i]);
             #endif
             #ifdef USE_MyActuator
+                printf("Using MyActuator Motor %i\n",i);
                 this->myMotors[i] = new MyActuatorMotor(this->myCan, MotorIDs[i], MotorDirs[i]);
             #endif
             #ifdef USE_GPIO
+                printf("Using GPIO Motor %i\n",i);
                 this->myMotors[i] = new GPIOMotorWrapper(GPIO_FWPins[i], GPIO_BWPins[i], GPIO_ENPins[i], MotorDirs[i]);
             #endif
         #endif
